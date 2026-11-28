@@ -1,215 +1,204 @@
 
-<!-- ====================================================== -->
-<!-- JAHANZAIB GONDAL | PREMIUM DATA ENGINEER PROFILE       -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--       JAHANZAIB GONDAL - EXECUTIVE PORTFOLIO           -->
+<!--                  BLACK & GOLD                          -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:EEF5FF,50:E8E7FF,100:D9F2FF&height=190&section=header&text=JAHANZAIB%20GONDAL&fontSize=43&fontColor=243B64&fontAlignY=40&desc=DATA%20ENGINEER%20%7C%20CLOUD%20%7C%20ANALYTICS&descSize=17&descAlignY=65&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:191919,100:30240D&height=230&section=header&text=JAHANZAIB%20GONDAL&fontSize=48&fontColor=E8C46A&fontAlignY=40&desc=PRINCIPAL%20DATA%20ENGINEER&descSize=19&descColor=FFFFFF&descAlignY=63&animation=fadeIn" />
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=526DCD&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+Profile!;Designing+Scalable+Data+Platforms;Building+Enterprise+ETL+Pipelines;Azure+%7C+SQL+%7C+Python+%7C+AWS;Turning+Complex+Data+Into+Insights" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=D6B45B&center=true&vCenter=true&width=700&lines=Engineering+Reliable+Data+Platforms;Architecting+Enterprise+Data+Solutions;Building+Scalable+ETL+Pipelines;Azure+%7C+SQL+%7C+Python+%7C+AWS;Turning+Complex+Data+Into+Business+Value" />
 
 <br/><br/>
-
-<a href="https://github.com/jahanzaibismail">
-<img src="https://komarev.com/ghpvc/?username=jahanzaibismail&style=for-the-badge&color=647DE8&label=PROFILE+VISITORS" />
-</a>
-<a href="https://github.com/jahanzaibismail?tab=followers">
-<img src="https://img.shields.io/github/followers/jahanzaibismail?style=for-the-badge&color=8B75D7&labelColor=EDEAFF&label=FOLLOWERS" />
-</a>
-<a href="https://github.com/jahanzaibismail?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-4A90E2?style=for-the-badge" />
-</a>
-
-<br/><br/>
-
-**Data Engineering | Cloud Architecture | Database Development**
-
-*Building reliable data pipelines and transforming data into business value.*
-
-<br/>
 
 <a href="https://linkedin.com/jahanzaibgondal">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-D6B45B?style=for-the-badge&logo=linkedin&logoColor=111111" />
 </a>
 <a href="mailto:thegondalism@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-D6B45B?style=for-the-badge&logo=gmail&logoColor=111111" />
 </a>
 <a href="https://github.com/jahanzaibismail">
-<img src="https://img.shields.io/badge/GitHub-Follow-24292F?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-D6B45B?style=for-the-badge&logo=github&logoColor=111111" />
 </a>
 
-</div>
-
----
-
-<!-- ABOUT ME -->
+<br/><br/>
 
 <table>
 <tr>
-<td bgcolor="#EEF5FF">
-
-## 👨‍💻 About Me
-
+<td align="center" bgcolor="#171717">
+<sub>ROLE</sub><br/>
+<b>Principal Data Engineer</b>
+</td>
+<td align="center" bgcolor="#171717">
+<sub>SPECIALIZATION</sub><br/>
+<b>Data Platforms & Cloud</b>
+</td>
+<td align="center" bgcolor="#171717">
+<sub>EDUCATION</sub><br/>
+<b>MSc Computer Science</b>
 </td>
 </tr>
 </table>
-
-I'm **Jahanzaib Gondal**, a Data Engineer and Software Developer with professional experience in enterprise data engineering, business intelligence, database development and cloud technologies.
-
-I enjoy designing scalable data platforms, developing reliable ETL/ELT pipelines, modernizing data warehouses and integrating enterprise applications.
-
-My goal is to build efficient, maintainable and high-performance data solutions that solve real-world business problems.
-
-- 💼 Professional experience across data engineering and BI.
-- ☁️ Experienced with Microsoft Azure and AWS.
-- 🗄️ Database development and performance optimization.
-- 🔄 Enterprise ETL/ELT and application integration.
-- 📊 Real-time analytics and business intelligence.
-- 🎓 MSc Computer Science — University of Lincoln, UK.
-- 🏅 Microsoft Azure Data Engineering — DP-203.
-
----
-
-<!-- TECH STACK -->
-
-<table>
-<tr>
-<td bgcolor="#EAF2FF">
-
-## 🧰 My Technology Universe
-
-</td>
-</tr>
-</table>
-
-### 💻 Programming Languages
-
-<div align="left">
-
-<img height="36" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-
-</div>
-
-### 🗄️ Databases
-
-<div align="left">
-
-<img height="36" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/TimescaleDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black"/>
-
-</div>
-
-### ☁️ Cloud & Data Engineering
-
-<div align="left">
-
-<img height="36" src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Azure_Data_Lake-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Event_Hubs-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Stream_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-
-</div>
-
-### 🔄 ETL & Integration
-
-<div align="left">
-
-<img height="36" src="https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Talend-FF6D70?style=for-the-badge&logo=talend&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apachespark&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/KingswaySoft-6976A5?style=for-the-badge"/>
-
-</div>
-
-### 📊 Analytics & DevOps
-
-<div align="left">
-
-<img height="36" src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img height="36" src="https://img.shields.io/badge/SSAS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-<img height="36" src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
 
 </div>
 
 ---
 
-<!-- EXPERTISE -->
+<div align="center">
+
+# THE ART OF DATA ENGINEERING
+
+<sub>DESIGNING • BUILDING • OPTIMIZING • DELIVERING</sub>
+
+</div>
+
+## 01 / About Me
 
 <table>
 <tr>
-<td bgcolor="#F0EDFF">
+<td bgcolor="#171717">
 
-## 🎯 Core Expertise
+<img src="https://img.shields.io/badge/WHO_I_AM-D6B45B?style=flat-square&labelColor=171717"/>
+
+### Engineering Data Into Business Value.
+
+I'm **Jahanzaib Gondal**, a Principal Data Engineer with 10+ years of professional experience across Data Engineering, Business Intelligence, Database Development and Cloud Technologies.
+
+I specialize in designing enterprise data platforms, modernizing data warehouses, developing scalable ETL/ELT pipelines and building integrations between business applications.
+
+My work focuses on making data systems reliable, efficient, scalable and ready for analytical workloads.
+
+**What drives me:**
+
+- Designing robust enterprise data architectures.
+- Building efficient data ingestion and transformation pipelines.
+- Modernizing legacy database and warehouse systems.
+- Delivering real-time analytics solutions.
+- Solving complex data performance challenges.
+- Sharing technical knowledge and mentoring engineers.
 
 </td>
 </tr>
 </table>
 
+## 02 / Technical Arsenal
+
+<sub>A curated collection of technologies and platforms used across my professional journey.</sub>
+
+### Programming Languages
+
+<div align="left">
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</div>
+
+### Database Technologies
+
+<div align="left">
+<img src="https://img.shields.io/badge/MS_SQL_SERVER-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/ORACLE-F80000?style=for-the-badge&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/COSMOS_DB-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/TIMESCALEDB-FDB515?style=for-the-badge&logo=timescale&logoColor=black"/>
+</div>
+
+### Cloud & Data Platforms
+
+<div align="left">
+<img src="https://img.shields.io/badge/MICROSOFT_AZURE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/AZURE_DATA_FACTORY-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/AZURE_DATA_LAKE-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/EVENT_HUBS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/STREAM_ANALYTICS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</div>
+
+### Integration & Data Processing
+
+<div align="left">
+<img src="https://img.shields.io/badge/SSIS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/TALEND-FF6D70?style=for-the-badge&logo=talend&logoColor=white"/>
+<img src="https://img.shields.io/badge/RABBITMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white"/>
+<img src="https://img.shields.io/badge/PARQUET-50ABF1?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/KINGSWAYSOFT-777777?style=for-the-badge"/>
+</div>
+
+### Analytics & DevOps
+
+<div align="left">
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111"/>
+<img src="https://img.shields.io/badge/SSAS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/SSRS-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/AZURE_DEVOPS-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white"/>
+</div>
+
+---
+
+## 03 / Engineering Capabilities
+
 <table>
 <tr>
-<td width="50%" bgcolor="#F5F8FF">
+<td width="50%" bgcolor="#171717">
 
-### 🏗️ Data Engineering
+<img src="https://img.shields.io/badge/01-D6B45B?style=flat-square"/>
+
+### Data Architecture
 
 - Enterprise Data Warehousing
-- ETL / ELT Pipelines
 - Data Lake Architecture
 - Dimensional Modeling
-- Data Quality
+- Data Integration
 - Data Migration
+- Data Quality Engineering
 
 </td>
-<td width="50%" bgcolor="#F7F3FF">
+<td width="50%" bgcolor="#171717">
 
-### ☁️ Cloud Engineering
+<img src="https://img.shields.io/badge/02-D6B45B?style=flat-square"/>
 
-- Microsoft Azure
-- AWS
+### Cloud Engineering
+
+- Azure Cloud Solutions
+- AWS Cloud Ecosystem
 - Azure Data Factory
 - Azure Event Hubs
-- Stream Analytics
+- Stream Processing
 - Cloud Modernization
 
 </td>
 </tr>
 <tr>
-<td width="50%" bgcolor="#F1FAFF">
+<td width="50%" bgcolor="#171717">
 
-### 🗄️ Database Engineering
+<img src="https://img.shields.io/badge/03-D6B45B?style=flat-square"/>
 
-- SQL Development
-- Query Optimization
+### Database Engineering
+
+- Advanced SQL Development
 - Stored Procedures
 - Indexing & Partitioning
-- Database Performance
-- Data Modeling
+- Query Optimization
+- Performance Tuning
+- Database Design
 
 </td>
-<td width="50%" bgcolor="#F6F5FF">
+<td width="50%" bgcolor="#171717">
 
-### 📊 Business Intelligence
+<img src="https://img.shields.io/badge/04-D6B45B?style=flat-square"/>
 
-- Power BI
+### Analytics Engineering
+
+- Power BI Reporting
 - SSAS / SSRS
 - Real-Time Analytics
-- Reporting Automation
-- Business Data Models
-- Data Visualization
+- ETL Automation
+- Data Transformation
+- Analytical Models
 
 </td>
 </tr>
@@ -217,355 +206,396 @@ My goal is to build efficient, maintainable and high-performance data solutions 
 
 ---
 
-<!-- ARCHITECTURE -->
-
-<table>
-<tr>
-<td bgcolor="#EAF7FF">
-
-## 🏛️ How I Think About Data Architecture
-
-</td>
-</tr>
-</table>
+## 04 / Data Architecture
 
 <div align="center">
 
-```text
-       ┌─────────────────────────────┐
-       │       DATA SOURCES          │
-       │  SQL | CRM | APIs | Events  │
-       └──────────────┬──────────────┘
-                      │
-                      ▼
-       ┌─────────────────────────────┐
-       │      DATA INGESTION         │
-       │  ADF | SSIS | Event Hubs    │
-       └──────────────┬──────────────┘
-                      │
-                      ▼
-       ┌─────────────────────────────┐
-       │    TRANSFORMATION           │
-       │  SQL | Python | ETL / ELT   │
-       └──────────────┬──────────────┘
-                      │
-                      ▼
-       ┌─────────────────────────────┐
-       │      DATA STORAGE           │
-       │ Data Lake | DWH | Parquet   │
-       └──────────────┬──────────────┘
-                      │
-                      ▼
-       ┌─────────────────────────────┐
-       │    ANALYTICS & INSIGHTS     │
-       │       Power BI              │
-       └─────────────────────────────┘
-```
+<img src="https://img.shields.io/badge/MY_DATA_ENGINEERING_PHILOSOPHY-D6B45B?style=for-the-badge&labelColor=171717"/>
 
 </div>
 
----
-
-<!-- PROJECTS -->
-
 <table>
 <tr>
-<td bgcolor="#EAF2FF">
+<td align="center" bgcolor="#171717">
 
-## 🚀 Selected Project Highlights
+### 01 — SOURCE
+
+<sub>Operational Systems • APIs • CRM • Databases</sub>
+
+⬇
+
+### 02 — INGESTION
+
+<sub>Azure Data Factory • SSIS • Event Hubs</sub>
+
+⬇
+
+### 03 — TRANSFORMATION
+
+<sub>SQL • Python • ETL / ELT • Data Validation</sub>
+
+⬇
+
+### 04 — STORAGE
+
+<sub>Azure Data Lake • Data Warehouse • Parquet</sub>
+
+⬇
+
+### 05 — ANALYTICS
+
+<sub>Power BI • Reporting • Enterprise Data Hub</sub>
 
 </td>
 </tr>
 </table>
 
-<table>
-<tr>
-<td bgcolor="#F5F8FF">
-
-### ⚡ 01. Enterprise Search Analytics Pipeline
-
-Designed an enterprise-scale real-time search analytics pipeline.
-
-**Technologies:** Azure Event Hubs, Azure Stream Analytics, Azure Data Lake, Parquet, Power BI.
-
-**Focus:** Real-time reporting and structured ingestion into Enterprise Data Hub.
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#F2F0FF">
-
-### ☁️ 02. Azure Data Warehouse Modernization
-
-Modernized data warehouse architecture and migrated SSIS workloads to Azure.
-
-**Technologies:** Azure, SQL Server, SSIS, Azure Data Factory.
-
-**Focus:** Performance improvements and operational cost reduction.
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#EFFAFF">
-
-### 🔗 03. HubSpot Enterprise Integration
-
-Integrated HubSpot with Enterprise Data Hub through automated data pipelines.
-
-**Technologies:** HubSpot, Azure Data Factory, Enterprise Data Hub.
-
-**Focus:** Enterprise application integration and reliable data movement.
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#F5F8FF">
-
-### 📡 04. Real-Time Sensor Data Processing
-
-Created streaming pipelines to ingest and process sensor data for dashboards and data warehouse workloads.
-
-**Technologies:** Azure Streaming, Data Pipelines, SQL.
-
-**Focus:** Real-time data processing and analytics.
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#F2F0FF">
-
-### 🚄 05. ETL Performance Optimization
-
-Redesigned legacy ETL and data migration processes, introducing table partitioning.
-
-**Technologies:** SQL Server, SSIS, Talend, Oracle.
-
-**Focus:** Reduced legacy migration processing time by more than 50%.
-
-</td>
-</tr>
-</table>
-
-<sub>These highlights summarize professional experience. They do not represent public repositories or disclose confidential client information.</sub>
+*Reliable data flow. Consistent quality. Meaningful insights.*
 
 ---
 
-<!-- GITHUB DASHBOARD -->
+## 05 / Selected Engineering Projects
+
+<sub>Professional experience highlights — not confidential client source code.</sub>
 
 <table>
 <tr>
-<td bgcolor="#EAF2FF">
+<td bgcolor="#171717">
 
-## 📊 My GitHub Dashboard
+<img src="https://img.shields.io/badge/PROJECT_01-D6B45B?style=flat-square"/>
+
+### Enterprise Search Analytics Pipeline
+
+Designed and implemented an enterprise-scale real-time search analytics pipeline.
+
+**Technology Stack**
+
+`Azure Event Hubs` `Stream Analytics` `Azure Data Lake` `Parquet` `Power BI`
+
+**Engineering Focus**
+
+- Real-time event ingestion.
+- Streaming data processing.
+- Structured data storage.
+- Power BI reporting.
+- Enterprise Data Hub integration.
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+<img src="https://img.shields.io/badge/PROJECT_02-D6B45B?style=flat-square"/>
+
+### Azure Data Warehouse Modernization
+
+Modernized enterprise data warehouse workloads and migrated SSIS packages to Azure.
+
+**Technology Stack**
+
+`Azure` `SQL Server` `SSIS` `Azure Data Factory`
+
+**Engineering Focus**
+
+- Data warehouse migration.
+- ETL architecture optimization.
+- Application performance improvements.
+- Operational cost reduction.
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+<img src="https://img.shields.io/badge/PROJECT_03-D6B45B?style=flat-square"/>
+
+### HubSpot Enterprise Data Integration
+
+Integrated HubSpot with Enterprise Data Hub through Azure Data Factory.
+
+**Technology Stack**
+
+`HubSpot` `Azure Data Factory` `Enterprise Data Hub`
+
+**Engineering Focus**
+
+- Automated data integration.
+- Data movement and transformation.
+- Enterprise application connectivity.
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+<img src="https://img.shields.io/badge/PROJECT_04-D6B45B?style=flat-square"/>
+
+### Real-Time Sensor Data Platform
+
+Built streaming pipelines to ingest sensor data and process it in real time for dashboards and data warehouse workloads.
+
+**Technology Stack**
+
+`Streaming Pipelines` `Azure` `SQL` `Data Warehouse`
+
+**Engineering Focus**
+
+- Real-time ingestion.
+- Data processing.
+- Analytical data delivery.
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+<img src="https://img.shields.io/badge/PROJECT_05-D6B45B?style=flat-square"/>
+
+### Legacy ETL Performance Optimization
+
+Redesigned legacy ETL and migration routines, introducing table partitioning.
+
+**Technology Stack**
+
+`SQL Server` `SSIS` `Talend` `Oracle`
+
+**Engineering Focus**
+
+- ETL redesign.
+- Query optimization.
+- Execution and error logging.
+- Reduced migration processing time by more than 50%.
 
 </td>
 </tr>
 </table>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jahanzaibismail&show_icons=true&hide_border=true&bg_color=F4F7FF&title_color=526DCD&icon_color=7A69CE&text_color=344563&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahanzaibismail&layout=compact&hide_border=true&bg_color=F4F7FF&title_color=526DCD&text_color=344563" />
-
-<br/><br/>
-
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=jahanzaibismail&theme=default&hide_border=true&background=F4F7FF&ring=526DCD&fire=E59B50&currStreakLabel=526DCD" />
-
-</div>
 
 ---
 
-<!-- CONTRIBUTION -->
+## 06 / Professional Journey
+
+<sub>A career built around databases, integration, cloud and enterprise data platforms.</sub>
 
 <table>
 <tr>
-<td bgcolor="#EAF7FF">
+<td bgcolor="#171717">
 
-## 🐍 Contribution Activity
+<img src="https://img.shields.io/badge/2024_%E2%80%94_PRESENT-D6B45B?style=flat-square"/>
+
+### Principal Data Engineer
+
+**Calrom · Manchester, UK**
+
+- Leading data warehouse and SSIS modernization on Azure.
+- Improving data quality, validation and error handling.
+- Optimizing ETL execution and data warehouse architecture.
+- Integrating HubSpot with Enterprise Data Hub.
+- Designing real-time search analytics pipelines.
+- Sharing technical knowledge across engineering teams.
 
 </td>
 </tr>
-</table>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/jahanzaibismail/jahanzaibismail/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-<!-- EXPERIENCE -->
-
-<table>
 <tr>
-<td bgcolor="#F0EDFF">
+<td bgcolor="#171717">
 
-## 💼 Professional Journey
+<img src="https://img.shields.io/badge/2022_%E2%80%94_2023-D6B45B?style=flat-square"/>
+
+### Senior Data Engineer
+
+**Calrom · Manchester, UK**
+
+- Developed streaming pipelines for sensor data.
+- Integrated Dynamics CRM with RabbitMQ.
+- Prepared datasets for ML price-prediction models.
+- Automated secure FTP report delivery.
+- Developed Azure Data Lake to warehouse ETL.
+- Supported production releases and engineering teams.
 
 </td>
 </tr>
-</table>
+<tr>
+<td bgcolor="#171717">
 
-<details>
-<summary><b>🏆 Principal Data Engineer — Calrom</b> | January 2024 – Present</summary>
+<img src="https://img.shields.io/badge/2020_%E2%80%94_2022-D6B45B?style=flat-square"/>
 
-- Orchestrating data warehouse and SSIS migration to Azure.
-- Improving data quality and validation.
-- Optimizing warehouse architecture and ETL execution.
-- HubSpot integration with Enterprise Data Hub using ADF.
-- Designed real-time search analytics pipelines.
-- Supporting team development and technical decisions.
+### Senior Data Engineer
 
-</details>
+**Calrom · Lahore, Pakistan**
 
-<details>
-<summary><b>🚀 Senior Data Engineer — Calrom</b> | March 2022 – December 2023</summary>
-
-- Created real-time sensor data pipelines.
-- Integrated Microsoft Dynamics CRM with RabbitMQ.
-- Built datasets for machine learning price prediction.
-- Automated report delivery to secured FTP servers.
-- Developed Azure Data Lake to warehouse pipelines.
-- Supported production monitoring and deployments.
-- Assisted associate and mid-level engineers.
-
-</details>
-
-<details>
-<summary><b>⚙️ Senior Data Engineer — Calrom</b> | January 2020 – February 2022</summary>
-
-- Developed SQL objects and SSIS packages.
-- Built multiple Data Lakes.
+- Built data lakes and streaming pipelines.
+- Developed stored procedures, SSIS packages, triggers and views.
+- Delivered Dynamics CRM integrations using KingswaySoft.
 - Designed ETL and data movement solutions.
-- Integrated Dynamics CRM using KingswaySoft.
-- Created technical designs and data mappings.
-- Improved SQL performance and data quality.
-- Supported Azure transformation projects.
+- Optimized SQL queries and production workloads.
+- Produced technical designs and documentation.
 
-</details>
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
 
-<details>
-<summary><b>💻 Software Engineer — Systems Limited</b> | May 2019 – December 2019</summary>
+<img src="https://img.shields.io/badge/2019-D6B45B?style=flat-square"/>
+
+### Software Engineer
+
+**Systems Limited · Lahore, Pakistan**
 
 - Worked with SQL Server, SSIS, SSAS and SSRS.
-- Developed reporting solutions.
+- Developed reporting and database solutions.
 - Worked with PostgreSQL and TimescaleDB.
 
-</details>
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
 
-<details>
-<summary><b>🔄 ETL Developer — IBEX Global</b> | September 2018 – May 2019</summary>
+<img src="https://img.shields.io/badge/2018_%E2%80%94_2019-D6B45B?style=flat-square"/>
+
+### ETL Developer
+
+**IBEX Global · Lahore, Pakistan**
 
 - Developed and optimized ETL routines.
 - Implemented slowly changing dimensions.
-- Created complex SQL procedures and functions.
-- Worked on warehouse reporting and data transformations.
+- Created stored procedures and reporting solutions.
+- Optimized warehouse population logic.
 
-</details>
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
 
-<details>
-<summary><b>📊 Business Intelligence Developer — Autosoft Dynamics</b> | September 2016 – September 2018</summary>
+<img src="https://img.shields.io/badge/2016_%E2%80%94_2018-D6B45B?style=flat-square"/>
+
+### Business Intelligence Developer
+
+**Autosoft Dynamics · Lahore, Pakistan**
 
 - Designed data warehouse dimensions and facts.
-- Developed SSIS routines.
-- Implemented table partitioning.
-- Reduced legacy migration processing time by over 50%.
-- Worked with Talend and Oracle.
-
-</details>
-
----
-
-<!-- EDUCATION -->
-
-<table>
-<tr>
-<td bgcolor="#EAF2FF">
-
-## 🎓 Education & Certifications
+- Developed SQL Server Integration Services routines.
+- Introduced table partitioning.
+- Reduced legacy migration processing time by more than 50%.
+- Worked with Talend Open Studio and Oracle.
 
 </td>
 </tr>
 </table>
 
-<table>
-<tr>
-<th>Qualification</th>
-<th>Institution</th>
-<th>Year</th>
-</tr>
-<tr>
-<td>MSc Computer Science</td>
-<td>University of Lincoln, UK</td>
-<td>2022–2023</td>
-</tr>
-<tr>
-<td>BSc Computer Science</td>
-<td>Government College University Lahore</td>
-<td>2012–2016</td>
-</tr>
-<tr>
-<td>DP-203 Azure Data Engineering</td>
-<td>Microsoft</td>
-<td>2023</td>
-</tr>
-</table>
-
 ---
 
-<!-- CURRENT FOCUS -->
+## 07 / Education & Certification
 
 <table>
 <tr>
-<td bgcolor="#F0EDFF">
+<td bgcolor="#171717">
 
-## 🔭 Currently Exploring
+### 🎓 Master of Science — Computer Science
+
+**University of Lincoln, United Kingdom**
+
+2022 – 2023
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+### 🎓 Bachelor of Science — Computer Science
+
+**Government College University Lahore**
+
+2012 – 2016
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#171717">
+
+### 🏅 Microsoft Certified — Azure Data Engineering
+
+**DP-203: Data Engineering on Microsoft Azure**
+
+February 2023
 
 </td>
 </tr>
 </table>
 
-- ☁️ Modern cloud data architectures.
-- ⚡ High-performance data pipelines.
-- 🏗️ Enterprise data platform modernization.
-- 📊 Advanced analytics and reporting.
-- 🤖 Data engineering and machine learning integration.
-- 🧠 New technologies and continuous learning.
-
 ---
 
-<!-- CONNECT -->
+## 08 / Engineering Principles
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:EAF2FF,50:E9E5FF,100:DDF5FF&height=130&section=header&text=LET'S%20CONNECT&fontSize=35&fontColor=344563&animation=fadeIn" />
+<table>
+<tr>
+<td align="center" bgcolor="#171717">
 
-### Have an interesting idea or project?
+### RELIABILITY
 
-I'm always happy to connect with developers, data engineers and technology enthusiasts.
+<sub>Build systems that can be trusted.</sub>
+
+</td>
+<td align="center" bgcolor="#171717">
+
+### PERFORMANCE
+
+<sub>Make every data process efficient.</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" bgcolor="#171717">
+
+### SCALABILITY
+
+<sub>Design for tomorrow's data needs.</sub>
+
+</td>
+<td align="center" bgcolor="#171717">
+
+### QUALITY
+
+<sub>Make data accurate and meaningful.</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## 09 / Let's Build Something Meaningful
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:151515,50:28200F,100:171717&height=150&section=header&text=LET%27S%20CONNECT&fontSize=37&fontColor=D6B45B&animation=fadeIn"/>
+
+### Open to meaningful technical conversations and collaboration.
 
 <br/>
 
 <a href="https://linkedin.com/jahanzaibgondal">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-D6B45B?style=for-the-badge&logo=linkedin&logoColor=111111"/>
 </a>
 
 <a href="mailto:thegondalism@gmail.com">
-<img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/SEND_AN_EMAIL-D6B45B?style=for-the-badge&logo=gmail&logoColor=111111"/>
 </a>
 
 <a href="https://github.com/jahanzaibismail">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-24292F?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-D6B45B?style=for-the-badge&logo=github&logoColor=111111"/>
 </a>
 
 <br/><br/>
 
-**Thanks for visiting my profile!**
+<sub>Bolton, United Kingdom</sub>
 
-*Data is the foundation. Engineering makes it powerful.*
+<br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:DDF5FF,50:E9E5FF,100:EAF2FF&height=110&section=footer"/>
+**ENGINEERING DATA. BUILDING THE FUTURE.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:30240D,50:191919,100:080808&height=110&section=footer"/>
 
 </div>
