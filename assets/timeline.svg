@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="Career timeline: 2016 BI Developer at Autosoft Dynamics, 2018 ETL Developer at IBEX Global, 2019 Software Engineer at Systems Ltd, 2020 Senior Data Engineer at Calrom in Lahore, 2022 Senior Data Engineer at Calrom in Manchester and MSc at University of Lincoln, 2024 Principal Data Engineer at Calrom">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0e13"/><stop offset="1" stop-color="#1c160a"/></linearGradient>
+    <linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#8a6c2a"/><stop offset="1" stop-color="#F6DE97"/></linearGradient>
+  </defs>
+  <style>
+    text{font-family:Segoe UI,Helvetica Neue,Arial,sans-serif}
+    .y{font-size:13px;font-weight:800;fill:#E8C46A}
+    .r{font-size:13px;font-weight:700;fill:#e6edf3}
+    .c{font-size:11px;fill:#9aa4b2}
+  </style>
+  <rect width="900" height="250" rx="14" fill="url(#bg)" stroke="#E8C46A" stroke-opacity=".25"/>
+  <text x="28" y="38" font-size="18" font-weight="700" fill="#E8C46A">Career path · 10+ years</text>
+  <line x1="60" y1="140" x2="850" y2="140" stroke="#2a2f38" stroke-width="4" stroke-linecap="round"/>
+  <line x1="60" y1="140" x2="850" y2="140" stroke="url(#ln)" stroke-width="4" stroke-linecap="round" stroke-dasharray="790" stroke-dashoffset="790">
+    <animate attributeName="stroke-dashoffset" values="790;0;0;790" keyTimes="0;.6;.92;1" dur="9s" repeatCount="indefinite"/>
+  </line>
+  <!-- pulse travelling -->
+  <circle r="6" cy="140" fill="#F6DE97"><animate attributeName="cx" values="60;850;850;60" keyTimes="0;.6;.92;1" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.6;.62;1" dur="9s" repeatCount="indefinite"/></circle>
+
+  <!-- nodes: x positions by year 2016..2026 over 60..850 (79/yr) -->
+  <g>
+    <g transform="translate(66 140)"><circle r="9" fill="#141922" stroke="#E8C46A" stroke-width="3"/><circle r="4" fill="#E8C46A" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.02;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <text y="-52" class="y" text-anchor="start" x="-6">2016</text><text y="-34" class="r" x="-6">BI Developer</text><text y="-19" class="c" x="-6">Autosoft Dynamics</text></g>
+    <g transform="translate(218 140)"><circle r="9" fill="#141922" stroke="#E8C46A" stroke-width="3"/><circle r="4" fill="#E8C46A" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.11;.12;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <text y="36" class="y" text-anchor="middle">2018</text><text y="54" class="r" text-anchor="middle">ETL Developer</text><text y="69" class="c" text-anchor="middle">IBEX Global</text></g>
+    <g transform="translate(297 140)"><circle r="9" fill="#141922" stroke="#E8C46A" stroke-width="3"/><circle r="4" fill="#E8C46A" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.17;.18;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <text y="-52" class="y" text-anchor="middle">2019</text><text y="-34" class="r" text-anchor="middle">Software Engineer</text><text y="-19" class="c" text-anchor="middle">Systems Ltd</text></g>
+    <g transform="translate(376 140)"><circle r="9" fill="#141922" stroke="#E8C46A" stroke-width="3"/><circle r="4" fill="#E8C46A" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.23;.24;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <text y="36" class="y" text-anchor="middle">2020</text><text y="54" class="r" text-anchor="middle">Senior Data Engineer</text><text y="69" class="c" text-anchor="middle">Calrom · Lahore</text></g>
+    <g transform="translate(534 140)"><circle r="9" fill="#141922" stroke="#E8C46A" stroke-width="3"/><circle r="4" fill="#E8C46A" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.35;.36;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <text y="-52" class="y" text-anchor="middle">2022</text><text y="-34" class="r" text-anchor="middle">Moved to the UK</text><text y="-19" class="c" text-anchor="middle">Calrom Manchester · MSc Lincoln</text></g>
+    <g transform="translate(692 140)"><circle r="12" fill="#141922" stroke="#F6DE97" stroke-width="3"/><circle r="6" fill="#F6DE97" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.47;.48;.92;1" dur="9s" repeatCount="indefinite"/></circle>
+      <circle r="12" fill="none" stroke="#F6DE97" opacity="0"><animate attributeName="r" values="12;26" dur="1.6s" begin="4.4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".8;0" dur="1.6s" begin="4.4s" repeatCount="indefinite"/></circle>
+      <text y="38" class="y" text-anchor="middle">2024 → now</text><text y="56" class="r" text-anchor="middle" fill="#F6DE97">Principal Data Engineer</text><text y="71" class="c" text-anchor="middle">Calrom · Manchester</text></g>
+    <g transform="translate(830 140)"><circle r="7" fill="none" stroke="#9aa4b2" stroke-dasharray="3 3"/>
+      <text y="-30" class="c" text-anchor="end" x="10">next:</text><text y="-16" class="r" text-anchor="end" x="10" fill="#9aa4b2">AI-ready data</text></g>
+  </g>
+</svg>

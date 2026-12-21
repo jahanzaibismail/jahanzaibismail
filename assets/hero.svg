@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Jahanzaib Gondal, Principal Data Engineer: animated data pipeline from sources to an enterprise data hub to live dashboards">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06080c"/>
+      <stop offset=".55" stop-color="#10141b"/>
+      <stop offset="1" stop-color="#2b1f09"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" x2="1">
+      <stop offset="0" stop-color="#F6DE97"/>
+      <stop offset=".5" stop-color="#E8C46A"/>
+      <stop offset="1" stop-color="#B8902F"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#6b5523"/>
+      <stop offset="1" stop-color="#E8C46A"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#E8C46A" stroke-opacity=".06"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#E8C46A" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#E8C46A" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="380" rx="14"/></clipPath>
+    <clipPath id="nameclip"><text x="56" y="150" font-family="Segoe UI,Helvetica Neue,Arial,sans-serif" font-size="58" font-weight="800">Jahanzaib Gondal</text></clipPath>
+
+    <path id="p1" d="M690 96 C 760 96, 770 170, 850 178"/>
+    <path id="p2" d="M690 190 C 760 190, 780 190, 850 190"/>
+    <path id="p3" d="M690 284 C 760 284, 770 210, 850 202"/>
+    <path id="p4" d="M940 190 C 975 190, 985 150, 1012 150"/>
+    <path id="p5" d="M940 190 C 975 190, 985 250, 1012 252"/>
+  </defs>
+
+  <style>
+    .t{font-family:Segoe UI,Helvetica Neue,Arial,sans-serif}
+    .m{font-family:Consolas,Menlo,"DejaVu Sans Mono",monospace}
+    .lbl{font-size:12px;fill:#c9ced6;letter-spacing:.5px}
+    .node{fill:#141922;stroke:#E8C46A;stroke-opacity:.55}
+    .wire{fill:none;stroke:#E8C46A;stroke-opacity:.22;stroke-width:2}
+    .flow{fill:none;stroke:#E8C46A;stroke-width:2;stroke-dasharray:6 14;animation:dash 1.4s linear infinite}
+    @keyframes dash{to{stroke-dashoffset:-40}}
+    @media (prefers-reduced-motion:reduce){.flow{animation:none}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+
+    <!-- drifting data columns -->
+    <g class="m" font-size="11" fill="#E8C46A" fill-opacity=".10">
+      <text x="560" y="0">1 0 1 1 0 0 1 0 1 1 0 1<animateTransform attributeName="transform" type="translate" from="0 0" to="0 420" dur="14s" repeatCount="indefinite"/></text>
+      <text x="1150" y="-60">0 1 1 0 1 0 0 1 1 0<animateTransform attributeName="transform" type="translate" from="0 0" to="0 480" dur="18s" repeatCount="indefinite"/></text>
+    </g>
+
+    <!-- ===== Left: identity ===== -->
+    <g class="t">
+      <g opacity="0">
+        <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
+        <rect x="56" y="58" width="236" height="28" rx="14" fill="#E8C46A" fill-opacity=".12" stroke="#E8C46A" stroke-opacity=".45"/>
+        <circle cx="76" cy="72" r="5" fill="#3fb950"><animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" repeatCount="indefinite"/></circle>
+        <text x="90" y="77" font-size="13" fill="#F3E3B5" font-weight="600">Open to remote · UK · EU · US · ME</text>
+      </g>
+
+      <text x="56" y="150" font-size="58" font-weight="800" fill="url(#gold)">Jahanzaib Gondal</text>
+      <!-- light sweep across the name -->
+      <g clip-path="url(#nameclip)">
+        <rect x="-200" y="90" width="140" height="80" fill="url(#shine)" transform="skewX(-20)">
+          <animate attributeName="x" values="-200;700;700" keyTimes="0;.45;1" dur="5s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <text x="58" y="194" font-size="25" font-weight="600" fill="#ffffff" opacity="0">Principal Data Engineer<animate attributeName="opacity" from="0" to="1" begin=".4s" dur="1s" fill="freeze"/></text>
+      <text x="58" y="226" font-size="16" fill="#9aa4b2" opacity="0">Azure · Microsoft Fabric · Power BI · SQL Server · AI-ready data<animate attributeName="opacity" from="0" to="1" begin=".8s" dur="1s" fill="freeze"/></text>
+
+      <!-- KPI chips -->
+      <g opacity="0" font-size="13" font-weight="700">
+        <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="1s" fill="freeze"/>
+        <rect x="56" y="252" width="120" height="46" rx="8" fill="#141922" stroke="#E8C46A" stroke-opacity=".35"/>
+        <text x="70" y="273" fill="#E8C46A" font-size="18">10+ yrs</text><text x="70" y="290" fill="#9aa4b2" font-size="11" font-weight="400">data &amp; BI</text>
+        <rect x="184" y="252" width="120" height="46" rx="8" fill="#141922" stroke="#E8C46A" stroke-opacity=".35"/>
+        <text x="198" y="273" fill="#E8C46A" font-size="18">−20% cost</text><text x="198" y="290" fill="#9aa4b2" font-size="11" font-weight="400">Azure migration</text>
+        <rect x="312" y="252" width="120" height="46" rx="8" fill="#141922" stroke="#E8C46A" stroke-opacity=".35"/>
+        <text x="326" y="273" fill="#E8C46A" font-size="18">+30% perf</text><text x="326" y="290" fill="#9aa4b2" font-size="11" font-weight="400">data warehouse</text>
+        <rect x="440" y="252" width="120" height="46" rx="8" fill="#141922" stroke="#E8C46A" stroke-opacity=".35"/>
+        <text x="454" y="273" fill="#E8C46A" font-size="18">24s → 1s</text><text x="454" y="290" fill="#9aa4b2" font-size="11" font-weight="400">SQL tuning</text>
+      </g>
+    </g>
+
+    <!-- ===== Right: live pipeline ===== -->
+    <!-- wires -->
+    <use href="#p1" class="wire"/><use href="#p2" class="wire"/><use href="#p3" class="wire"/>
+    <use href="#p4" class="wire"/><use href="#p5" class="wire"/>
+    <use href="#p1" class="flow"/><use href="#p2" class="flow"/><use href="#p3" class="flow"/>
+    <use href="#p4" class="flow"/><use href="#p5" class="flow"/>
+
+    <!-- sources -->
+    <g class="t">
+      <rect class="node" x="600" y="74" width="92" height="44" rx="9"/>
+      <text x="646" y="94" text-anchor="middle" font-size="12" font-weight="700" fill="#E8C46A">SQL · ORACLE</text>
+      <text x="646" y="109" text-anchor="middle" class="lbl" font-size="10">warehouses</text>
+
+      <rect class="node" x="600" y="168" width="92" height="44" rx="9"/>
+      <text x="646" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#E8C46A">CRM</text>
+      <text x="646" y="203" text-anchor="middle" class="lbl" font-size="10">D365 · HubSpot</text>
+
+      <rect class="node" x="600" y="262" width="92" height="44" rx="9"/>
+      <text x="646" y="282" text-anchor="middle" font-size="12" font-weight="700" fill="#E8C46A">EVENTS</text>
+      <text x="646" y="297" text-anchor="middle" class="lbl" font-size="10">~200K / day</text>
+    </g>
+
+    <!-- particles -->
+    <g fill="#F6DE97">
+      <circle r="4"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="1.8s" begin=".3s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="1.8s" begin="1.2s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+      <circle r="4"><animateMotion dur="1.2s" begin=".1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="1.2s" begin=".5s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+      <circle r="3"><animateMotion dur="1.2s" begin=".9s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+      <circle r="3.5"><animateMotion dur="1.5s" begin=".2s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+      <circle r="3.5"><animateMotion dur="1.5s" begin=".9s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+    </g>
+
+    <!-- hub: stacked layers -->
+    <circle cx="895" cy="190" r="86" fill="url(#glow)"><animate attributeName="r" values="70;92;70" dur="3s" repeatCount="indefinite"/></circle>
+    <g class="t" text-anchor="middle">
+      <ellipse cx="895" cy="232" rx="46" ry="12" fill="#3d3214" stroke="#E8C46A" stroke-opacity=".6"/>
+      <rect x="849" y="208" width="92" height="24" fill="#3d3214"/>
+      <ellipse cx="895" cy="208" rx="46" ry="12" fill="#5a4719" stroke="#E8C46A" stroke-opacity=".6"/>
+      <rect x="849" y="184" width="92" height="24" fill="#5a4719"/>
+      <ellipse cx="895" cy="184" rx="46" ry="12" fill="#8a6c2a" stroke="#E8C46A" stroke-opacity=".7"/>
+      <rect x="849" y="160" width="92" height="24" fill="#8a6c2a"/>
+      <ellipse cx="895" cy="160" rx="46" ry="12" fill="#E8C46A"><animate attributeName="fill" values="#E8C46A;#F6DE97;#E8C46A" dur="2s" repeatCount="indefinite"/></ellipse>
+      <text x="895" y="201" font-size="10" font-weight="700" fill="#fff">PUBLISH</text>
+      <text x="895" y="224" font-size="10" font-weight="700" fill="#F3E3B5">STAGING</text>
+      <text x="895" y="246" font-size="10" font-weight="700" fill="#c9ced6" dy="2">RAW</text>
+      <text x="895" y="135" font-size="12" font-weight="700" fill="#E8C46A">ENTERPRISE DATA HUB</text>
+    </g>
+
+    <!-- outputs: dashboard + AI -->
+    <g class="t">
+      <rect x="1012" y="96" width="156" height="110" rx="10" fill="#141922" stroke="#E8C46A" stroke-opacity=".45"/>
+      <text x="1024" y="115" font-size="11" font-weight="700" fill="#E8C46A">POWER BI · HOURLY</text>
+      <g fill="url(#bar)">
+        <rect x="1026" y="150" width="14" height="44"><animate attributeName="height" values="44;30;52;44" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="150;164;142;150" dur="3s" repeatCount="indefinite"/></rect>
+        <rect x="1046" y="140" width="14" height="54"><animate attributeName="height" values="54;62;40;54" dur="3.4s" repeatCount="indefinite"/><animate attributeName="y" values="140;132;154;140" dur="3.4s" repeatCount="indefinite"/></rect>
+        <rect x="1066" y="160" width="14" height="34"><animate attributeName="height" values="34;48;26;34" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="160;146;168;160" dur="2.6s" repeatCount="indefinite"/></rect>
+        <rect x="1086" y="132" width="14" height="62"><animate attributeName="height" values="62;50;66;62" dur="3.2s" repeatCount="indefinite"/><animate attributeName="y" values="132;144;128;132" dur="3.2s" repeatCount="indefinite"/></rect>
+      </g>
+      <polyline points="1108,180 1122,166 1134,172 1146,150 1158,140" fill="none" stroke="#3fb950" stroke-width="2"/>
+      <circle r="3.5" fill="#3fb950"><animateMotion dur="2.5s" repeatCount="indefinite" path="M1108 180 L1122 166 L1134 172 L1146 150 L1158 140"/></circle>
+      <line x1="1024" y1="194" x2="1160" y2="194" stroke="#9aa4b2" stroke-opacity=".3"/>
+
+      <rect x="1012" y="224" width="156" height="58" rx="10" fill="#141922" stroke="#E8C46A" stroke-opacity=".45"/>
+      <text x="1024" y="243" font-size="11" font-weight="700" fill="#E8C46A">AI AGENTS</text>
+      <text x="1024" y="260" font-size="10" fill="#c9ced6">read-only · human approval</text>
+      <rect x="1024" y="267" width="132" height="6" rx="3" fill="#2a2f38"/>
+      <rect x="1024" y="267" width="40" height="6" rx="3" fill="#E8C46A"><animate attributeName="width" values="10;132;132;10" keyTimes="0;.7;.9;1" dur="4s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- ticker -->
+    <rect x="0" y="330" width="1200" height="50" fill="#000" fill-opacity=".35"/>
+    <g class="m" font-size="13" fill="#9aa4b2">
+      <text x="0" y="360"><tspan fill="#E8C46A">▸</tspan> warehouse → Azure <tspan fill="#3fb950">−20% cost</tspan>   <tspan fill="#E8C46A">▸</tspan> finance check <tspan fill="#3fb950">24s → 1s</tspan>   <tspan fill="#E8C46A">▸</tspan> booking report <tspan fill="#3fb950">2 min → 7s</tspan>   <tspan fill="#E8C46A">▸</tspan> Dynamics 365 two-way sync <tspan fill="#3fb950">every 5 min</tspan>   <tspan fill="#E8C46A">▸</tspan> search events <tspan fill="#3fb950">~200K/day</tspan>   <tspan fill="#E8C46A">▸</tspan> IoT readings <tspan fill="#3fb950">~8.6M/day</tspan>   <tspan fill="#E8C46A">▸</tspan> legacy migration <tspan fill="#3fb950">−50% runtime</tspan>   <tspan fill="#E8C46A">▸</tspan> warehouse → Azure <tspan fill="#3fb950">−20% cost</tspan>   <tspan fill="#E8C46A">▸</tspan> finance check <tspan fill="#3fb950">24s → 1s</tspan>   <tspan fill="#E8C46A">▸</tspan> booking report <tspan fill="#3fb950">2 min → 7s</tspan>   <tspan fill="#E8C46A">▸</tspan> Dynamics 365 two-way sync <tspan fill="#3fb950">every 5 min</tspan>   <tspan fill="#E8C46A">▸</tspan> search events <tspan fill="#3fb950">~200K/day</tspan>   <tspan fill="#E8C46A">▸</tspan> IoT readings <tspan fill="#3fb950">~8.6M/day</tspan>   <tspan fill="#E8C46A">▸</tspan> legacy migration <tspan fill="#3fb950">−50% runtime</tspan>   <tspan fill="#E8C46A">▸</tspan> warehouse → Azure <tspan fill="#3fb950">−20% cost</tspan>   <tspan fill="#E8C46A">▸</tspan> finance check <tspan fill="#3fb950">24s → 1s</tspan>   <tspan fill="#E8C46A">▸</tspan> booking report <tspan fill="#3fb950">2 min → 7s</tspan>   <tspan fill="#E8C46A">▸</tspan> Dynamics 365 two-way sync <tspan fill="#3fb950">every 5 min</tspan>   <tspan fill="#E8C46A">▸</tspan> search events <tspan fill="#3fb950">~200K/day</tspan>   <tspan fill="#E8C46A">▸</tspan> IoT readings <tspan fill="#3fb950">~8.6M/day</tspan>   <tspan fill="#E8C46A">▸</tspan> legacy migration <tspan fill="#3fb950">−50% runtime</tspan>   
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-1612.44 0" dur="30s" repeatCount="indefinite"/>
+      </text>
+    </g>
+    <rect x="0" y="330" width="1200" height="1" fill="#E8C46A" fill-opacity=".35"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="14" fill="none" stroke="#E8C46A" stroke-opacity=".25"/>
+</svg>
