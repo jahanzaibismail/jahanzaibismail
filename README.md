@@ -304,7 +304,9 @@ flowchart LR
 
 <!-- Auto-updated daily from my public repositories. -->
 <!--START_SECTION:repos-->
-_This table fills itself in from my public repositories once the update workflow runs._
+| Project | What it does | Language | ⭐ | Updated |
+|---|---|---|:---:|---|
+| [**jahanzaibismail.github.io**](https://github.com/jahanzaibismail/jahanzaibismail.github.io) | jahanzaibismail.github.io | — | 0 | 2026-12-21 |
 <!--END_SECTION:repos-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -364,7 +366,7 @@ _This table fills itself in from my public repositories once the update workflow
 <a href="mailto:thegondalism@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-E8C46A?style=for-the-badge&logo=gmail&logoColor=111111"/></a>
 <a href="https://www.linkedin.com/in/jahanzaibgondal"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge&logo=linkedin&logoColor=E8C46A"/></a>
 
-<sub>Last refreshed: <!--START_SECTION:updated-->never<!--END_SECTION:updated--> · this profile updates itself with GitHub Actions</sub>
+<sub>Last refreshed: <!--START_SECTION:updated-->21 Dec 2026<!--END_SECTION:updated--> · this profile updates itself with GitHub Actions</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:30240D,50:191919,100:080808&height=110&section=footer"/>
 
