@@ -306,7 +306,8 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Project | What it does | Language | ⭐ | Updated |
 |---|---|---|:---:|---|
-| [**jahanzaibismail.github.io**](https://github.com/jahanzaibismail/jahanzaibismail.github.io) | jahanzaibismail.github.io | — | 0 | 2026-12-21 |
+| [**jahanzaibismail.github.io**](https://github.com/jahanzaibismail/jahanzaibismail.github.io) | jahanzaibismail.github.io | JavaScript | 0 | 2026-12-21 |
+| [**website**](https://github.com/jahanzaibismail/website) | Jahanzaib portfolio website | JavaScript | 0 | 2026-12-21 |
 <!--END_SECTION:repos-->
 
 <img src="assets/divider.svg" width="100%" alt=""/>
@@ -366,7 +367,7 @@ flowchart LR
 <a href="mailto:thegondalism@gmail.com"><img src="https://img.shields.io/badge/Start_a_conversation-E8C46A?style=for-the-badge&logo=gmail&logoColor=111111"/></a>
 <a href="https://www.linkedin.com/in/jahanzaibgondal"><img src="https://img.shields.io/badge/LinkedIn-191919?style=for-the-badge&logo=linkedin&logoColor=E8C46A"/></a>
 
-<sub>Last refreshed: <!--START_SECTION:updated-->21 Dec 2026<!--END_SECTION:updated--> · this profile updates itself with GitHub Actions</sub>
+<sub>Last refreshed: <!--START_SECTION:updated-->22 Dec 2026<!--END_SECTION:updated--> · this profile updates itself with GitHub Actions</sub>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:30240D,50:191919,100:080808&height=110&section=footer"/>
 
